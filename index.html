@@ -1,1 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A fan's guide to Utah Utes football.">
+  <title>Your Name | Utah Utes Fan Guide</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top">
 
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">Your Name</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="resume.html">Résumé</a></li>
+          <li><a href="data.html">Data</a></li>
+          <li><a href="video.html">Video</a></li>
+          <li><a href="trivia.html">Trivia Game</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="hero-inner">
+        <div>
+          <p class="eyebrow">University of Utah &middot; Salt Lake City</p>
+          <h1>Go Utes,<br><span>Utah Man Forever</span></h1>
+          <p class="lede">A fan's guide to Utah football: the history, the undefeated seasons, the rivalries, and the tradition at Rice-Eccles Stadium.</p>
+          <p>
+            <a class="btn btn-solid" href="#facts">Fun Facts &darr;</a>
+            <a class="btn btn-ghost" href="#fan-form">Join the Fan List &darr;</a>
+          </p>
+        </div>
+        <div class="badge">
+          <strong>13&ndash;0</strong>
+          <small>2008 Season</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stats-inner">
+        <div><strong>1892</strong><span>First Season</span></div>
+        <div><strong>2</strong><span>Undefeated Seasons</span></div>
+        <div><strong>2021&ndash;22</strong><span>Back-to-Back Pac-12 Titles</span></div>
+        <div><strong>18&ndash;9</strong><span>All-Time Bowl Record</span></div>
+      </div>
+    </div>
+
+    <div class="container">
+
+      <section id="facts">
+        <h2 class="section-title">Fun Facts</h2>
+        <p>The Utes have been playing football since <strong>1892</strong>, and a few seasons stand far above the rest. Here is what <em>every</em> fan should know:</p>
+
+        <ul>
+          <li>Utah went <strong>12&ndash;0 in 2004</strong> and beat Pittsburgh <strong>35&ndash;7</strong> in the Fiesta Bowl.</li>
+          <li>Utah went <strong>13&ndash;0 in 2008</strong> and beat Alabama <strong>31&ndash;17</strong> in the Sugar Bowl.</li>
+          <li>Quarterback <strong>Alex Smith</strong> was the No. 1 overall pick of the 2005 NFL Draft.</li>
+          <li>The mascot is <strong>Swoop</strong>, a red-tailed hawk.</li>
+        </ul>
+
+        <h3>Utah's Conference Journey</h3>
+        <ol>
+          <li>Independent and early conference play in the 1900s</li>
+          <li>Joined the <strong>Pac-12</strong> in 2011</li>
+          <li>Won the Pac-12 in <strong>2021</strong> and <strong>2022</strong></li>
+          <li>Joined the <strong>Big 12</strong> for the 2024 season</li>
+        </ol>
+
+        <figure>
+          <img src="images/field.svg" alt="Illustration of a football field with red end zones" width="800" height="360">
+          <figcaption>Fig. 1: Red end zones, white lines, and a ball at midfield.</figcaption>
+        </figure>
+
+        <blockquote>
+          "The Holy War" is the nickname for Utah's rivalry with BYU, one of the oldest rivalries in the West.
+        </blockquote>
+      </section>
+
+      <hr>
+
+      <section id="rivals">
+        <h2 class="section-title">The Rivals</h2>
+        <div class="card-grid">
+          <div class="card">
+            <h3>BYU</h3>
+            <p>The <strong>Holy War</strong>, played every year between the two Utah schools.</p>
+          </div>
+          <div class="card">
+            <h3>Utah State</h3>
+            <p>The <strong>Battle of the Brothers</strong> is played for the <em>Beehive Boot</em> trophy.</p>
+          </div>
+          <div class="card">
+            <h3>Colorado</h3>
+            <p>A rivalry that began in the Pac-12 and continues in the Big 12.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="more">
+        <h2 class="section-title">Learn More</h2>
+        <details>
+          <summary>What are the Utes' school colors?</summary>
+          <p>Red and white. The program's fight song is <em>"Utah Man."</em></p>
+        </details>
+        <details>
+          <summary>Where do the Utes play home games?</summary>
+          <p>At <code>Rice-Eccles Stadium</code> on the University of Utah campus, which also hosted the opening and closing ceremonies of the <strong>2002 Winter Olympics</strong>.</p>
+        </details>
+        <p>Read the full history on <a href="https://en.wikipedia.org/wiki/Utah_Utes_football" target="_blank" rel="noopener">Wikipedia</a>.</p>
+      </section>
+
+      <hr>
+
+      <section id="fan-form">
+        <h2 class="section-title">Join the Fan List</h2>
+        <form id="fan-form-el">
+          <div class="field">
+            <label for="fan-name">Your name</label>
+            <input type="text" id="fan-name" name="name" placeholder="e.g., Swoop Fan" required>
+          </div>
+          <div class="field">
+            <label for="fan-email">Email</label>
+            <input type="email" id="fan-email" name="email" placeholder="you@example.com">
+          </div>
+          <div class="field">
+            <label for="fan-year">Favorite season</label>
+            <select id="fan-year" name="season">
+              <option value="2004">2004 (12&ndash;0, Fiesta Bowl)</option>
+              <option value="2008" selected>2008 (13&ndash;0, Sugar Bowl)</option>
+              <option value="2021">2021 (Pac-12 champions)</option>
+              <option value="2022">2022 (Pac-12 champions)</option>
+            </select>
+          </div>
+          <fieldset>
+            <legend>How do you watch the Utes?</legend>
+            <label><input type="radio" name="watch" value="stadium" checked> At the stadium</label>
+            <label><input type="radio" name="watch" value="tv"> On TV</label>
+            <label><input type="radio" name="watch" value="radio"> On the radio</label>
+          </fieldset>
+          <div class="field">
+            <label><input type="checkbox" id="fan-tailgate"> I tailgate before kickoff</label>
+          </div>
+          <div class="field">
+            <label for="fan-note">Your favorite Utah memory</label>
+            <textarea id="fan-note" rows="3" name="note"></textarea>
+          </div>
+          <button type="submit" class="btn btn-red">Sign Me Up</button>
+          <p id="form-message" role="status"></p>
+        </form>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Your Name &middot; Built for a web development class &middot; Not affiliated with the University of Utah.</p>
+    <p><a href="#top" id="back-top">Back to top &uarr;</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
