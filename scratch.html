@@ -41,7 +41,34 @@
     style="border: none; max-width: 100%;"
     allowfullscreen>
 </iframe>
+<div class="media">
+    <h2>Interactive College Football Fan Map</h2>
+    <p>Hover over a county to see its five most popular teams.</p>
 
+    <div class="tableauPlaceholder" id="footballMap">
+        <object class="tableauViz" style="display:none;">
+            <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F">
+            <param name="embed_code_version" value="3">
+            <param name="path" value="shared/7WZKFWPKN">
+            <param name="toolbar" value="yes">
+            <param name="display_spinner" value="yes">
+            <param name="language" value="en-US">
+        </object>
+    </div>
+
+    <script>
+        var container = document.getElementById('footballMap');
+        var viz = container.getElementsByTagName('object')[0];
+        viz.style.width = '100%';
+        viz.style.height = '800px';
+
+        var script = document.createElement('script');
+        script.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+        viz.parentNode.insertBefore(script, viz);
+    </script>
+
+    <p>Visualization by Matt Sorenson</p>
+</div>
 </div> <a href="#top">Back to Top</a>
 <body id="top">
 </html>
