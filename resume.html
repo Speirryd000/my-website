@@ -1,129 +1,189 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Résumé | Your Name</title>
-  <link rel="stylesheet" href="css/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ryder Speirs | Resume</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #222;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        nav {
+            background-color: #222;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 4px solid #cc0000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            color: #ff7777;
+        }
+
+        .resume {
+            max-width: 850px;
+            margin: 40px auto;
+            background-color: white;
+            padding: 40px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 38px;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: #990000;
+            border-bottom: 2px solid #990000;
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+
+        h3 {
+            margin-bottom: 3px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #555;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #555;
+        }
+    </style>
 </head>
-<body id="top">
 
-  <header class="site-header">
-    <div class="nav-wrap">
-      <a class="brand" href="index.html">RYDER SPEIRS</a>
-      <nav aria-label="Main navigation">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a class="active" href="resume.html">Résumé</a></li>
-          <li><a href="data.html">Data</a></li>
-          <li><a href="video.html">Video</a></li>
-          <li><a href="trivia.html">Trivia Game</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+<body>
 
-  <main>
-    <div class="page-banner">
-      <div class="inner">
-        <p class="eyebrow">Curriculum Vitae</p>
-        <h1>Your Name</h1>
-        <p>you@example.com &middot; (555) 555-0123 &middot; Salt Lake City, UT</p>
-      </div>
-    </div>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="data.html">Data</a>
+    <a href="video.html">Video</a>
+    <a href="trivia.html">Trivia Game</a>
+    <a href="scratch.html">Utah Football</a>
+</nav>
 
-    <div class="container">
-      <section aria-label="Skills">
-        <ul class="tags">
-          <li>Teamwork</li>
-          <li>Communication</li>
-          <li>HTML &amp; CSS</li>
-          <li>Excel</li>
-          <li>Leadership</li>
-          <li>Problem Solving</li>
-        </ul>
-      </section>
+<div class="resume">
 
-      <section>
-        <h2 class="section-title">🎓 Education</h2>
-        <div class="job-head">
-          <h3>University of Utah</h3>
-          <span class="date">Expected May 2028</span>
-        </div>
-        <p><span class="role">Your Major</span> &middot; Salt Lake City, UT</p>
-        <ul>
-          <li>GPA: 3.XX / 4.00</li>
-          <li>Relevant coursework: [Add relevant coursework]</li>
-          <li>Clubs and activities: [Add clubs or activities]</li>
-        </ul>
-      </section>
+    <h1>Ryder Speirs</h1>
+    <p class="subtitle">
+        Provo, Utah | Brigham Young University
+    </p>
 
-      <section>
-        <h2 class="section-title">💼 Experience</h2>
+    <h2>Professional Summary</h2>
 
-        <div class="job-head">
-          <h3>[Job Title]</h3>
-          <span class="date">[Month Year] &ndash; [Month Year]</span>
-        </div>
-        <p><span class="role">[Company Name]</span> &middot; [City, State]</p>
-        <ul>
-          <li>[Describe an accomplishment, responsibility, or project.]</li>
-          <li>[Describe a second accomplishment or responsibility.]</li>
-        </ul>
+    <p>
+        Brigham Young University student pursuing a career
+        in finance with experience in sales, customer
+        relationships, and golf instruction. Interested
+        in corporate finance and wealth management.
+    </p>
 
-        <div class="job-head">
-          <h3>[Volunteer Role or Second Job]</h3>
-          <span class="date">[Year] &ndash; [Year]</span>
-        </div>
-        <p><span class="role">[Organization Name]</span> &middot; [City, State]</p>
-        <ul>
-          <li>[Describe what you did and any result.]</li>
-          <li>[Describe a second contribution or responsibility.]</li>
-        </ul>
-      </section>
+    <h2>Education</h2>
 
-      <section>
-        <h2 class="section-title">Skills Snapshot</h2>
-        <table>
-          <caption>Skill levels</caption>
-          <thead>
-            <tr>
-              <th>Skill</th>
-              <th>Level</th>
-              <th>Years</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>HTML &amp; CSS</td>
-              <td>Beginner</td>
-              <td>1</td>
-            </tr>
-            <tr>
-              <td>Microsoft Excel</td>
-              <td>Intermediate</td>
-              <td>3</td>
-            </tr>
-            <tr>
-              <td>Public Speaking</td>
-              <td>Advanced</td>
-              <td>4</td>
-            </tr>
-          </tbody>
-        </table>
+    <h3>Brigham Young University</h3>
+    <p>Pre-Business | Provo, Utah</p>
 
-        <p>
-          Want to talk?
-          <a href="mailto:you@example.com">Email me</a>
-          or visit my <a href="index.html">Utah Utes fan page</a>.
-        </p>
-      </section>
-    </div>
-  </main>
+    <ul>
+        <li>Intended Major: Finance</li>
+        <li>Relevant Coursework: Accounting, Information Systems,
+            Marketing, and Entrepreneurship</li>
+        <li>Participated in a private equity case competition</li>
+    </ul>
 
-  <footer>
-    <p>&copy; 2026 Your Name &middot; Built for a web development class &middot; Not affiliated with the University of Utah.</p>
-  </footer>
+    <h2>Professional Experience</h2>
+
+    <h3>Rumble Pest Control | Sales Representative</h3>
+    <p>Tennessee</p>
+
+    <ul>
+        <li>Ranked as the top-selling rookie across the company.</li>
+        <li>Generated new business through door-to-door sales.</li>
+        <li>Built customer relationships and addressed concerns
+            throughout the sales process.</li>
+    </ul>
+
+    <h3>Independent Golf Instructor</h3>
+    <p>Pleasant Grove, Utah</p>
+
+    <ul>
+        <li>Provide personalized golf instruction to players
+            of varying skill levels.</li>
+        <li>Use TrackMan technology to analyze swing mechanics
+            and ball flight.</li>
+        <li>Develop individualized practice plans to help
+            golfers improve their performance.</li>
+    </ul>
+
+    <h3>Cove Cleaning | Sales Account Manager</h3>
+
+    <ul>
+        <li>Identified potential commercial cleaning clients.</li>
+        <li>Communicated with business owners and followed
+            up on sales opportunities.</li>
+    </ul>
+
+    <h2>Leadership and Service</h2>
+
+    <h3>Full-Time Volunteer Missionary</h3>
+    <p>The Church of Jesus Christ of Latter-day Saints | Brazil</p>
+
+    <ul>
+        <li>Developed Portuguese language skills while serving
+            local communities.</li>
+        <li>Worked with individuals from diverse cultural
+            and economic backgrounds.</li>
+        <li>Developed communication, teamwork, and
+            time management skills.</li>
+    </ul>
+
+    <h2>Technical Skills</h2>
+
+    <ul>
+        <li>Microsoft Excel and VBA</li>
+        <li>Tableau and Data Visualization</li>
+        <li>SQL</li>
+        <li>HTML and CSS</li>
+        <li>Financial Accounting Fundamentals</li>
+        <li>English and Portuguese</li>
+    </ul>
+
+    <h2>Awards and Achievements</h2>
+
+    <ul>
+        <li>American Fork High School Golf Score Record Holder</li>
+        <li>First Team All-Region Golf</li>
+        <li>Top-Selling Rookie at Rumble Pest Control</li>
+    </ul>
+
+</div>
+
+<footer>
+    &copy; 2026 Ryder Speirs
+</footer>
 
 </body>
 </html>
